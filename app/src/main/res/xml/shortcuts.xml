@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="gojo_summon"
+        android:enabled="true"
+        android:icon="@drawable/ic_gojo_tile"
+        android:shortcutShortLabel="@string/shortcut_summon_short"
+        android:shortcutLongLabel="@string/shortcut_summon_long">
+        <intent
+            android:action="com.gojo.assistant.ACTION_SUMMON"
+            android:targetPackage="com.gojo.assistant"
+            android:targetClass="com.gojo.assistant.ui.assist.AssistActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="gojo_hollow_purple"
+        android:enabled="true"
+        android:icon="@drawable/ic_gojo_tile"
+        android:shortcutShortLabel="@string/shortcut_hollow_purple_short"
+        android:shortcutLongLabel="@string/shortcut_hollow_purple_long">
+        <intent
+            android:action="com.gojo.assistant.ACTION_HOLLOW_PURPLE"
+            android:targetPackage="com.gojo.assistant"
+            android:targetClass="com.gojo.assistant.ui.assist.AssistActivity" />
+    </shortcut>
+</shortcuts>

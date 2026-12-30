@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GOJO</string>
+    <string name="qs_tile_label">GOJO</string>
+    <string name="shortcut_summon_short">Ask GOJO</string>
+    <string name="shortcut_summon_long">Summon GOJO Voice &amp; Chat</string>
+    <string name="shortcut_hollow_purple_short">Hollow Purple</string>
+    <string name="shortcut_hollow_purple_long">Activate GOJO Hollow Purple Mode</string>
+</resources>
